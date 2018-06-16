@@ -51,11 +51,10 @@ Conclusion:
 The code worked fine and it will print the sentence according to the above scenarios.
 
 Code:
- 
-
+ ![](https://raw.githubusercontent.com/sheriaravind/Python-LabAssignment-1/master/Source/Images/Sentence1.PNG)
 
 Output:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Python-LabAssignment-1/master/Source/Images/Sentence%20Output.PNG)
 
 3. 
 Introduction:
@@ -77,7 +76,7 @@ Conclusion:
 The code worked fine, and it will print the 3 elements of the list whose sum is zero.
 
 Code and output:
- 
+ ![](https://raw.githubusercontent.com/sheriaravind/Python-LabAssignment-1/master/Source/Images/Triplets_Sum.PNG)
 
 4. 
 Introduction:
@@ -97,6 +96,7 @@ Lists of students enrolled in two subjects
 Conclusion:
 The code worked fine, and it will print the common and uncommon students.
 Code and Output:
+![](https://raw.githubusercontent.com/sheriaravind/Python-LabAssignment-1/master/Source/Images/Students.PNG)
 
 5.
 
@@ -118,7 +118,10 @@ Creating the objects and calling the various methods implemented in the program.
 Conclusion:
 The code worked fine, and it will print the details of every person, employee etc. and their count.
 Code and Output:
- 
+![](https://raw.githubusercontent.com/sheriaravind/Python-LabAssignment-1/master/Source/Images/Airline%20Booking1.PNG) 
+![](https://raw.githubusercontent.com/sheriaravind/Python-LabAssignment-1/master/Source/Images/Airline%20Booking2.PNG)
+![](https://raw.githubusercontent.com/sheriaravind/Python-LabAssignment-1/master/Source/Images/Airline%20Booking3.PNG)
+![](https://raw.githubusercontent.com/sheriaravind/Python-LabAssignment-1/master/Source/Images/Airline%20Booking%20Output.PNG)
 6. 
 
 Introduction:
@@ -140,4 +143,4 @@ The code worked fine, and it will print the most frequent element.
 
 Code and Output:
 
-
+![](https://raw.githubusercontent.com/sheriaravind/Python-LabAssignment-1/master/Source/Images/Triplets_Sum.PNG)
